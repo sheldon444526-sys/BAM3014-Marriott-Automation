@@ -1,0 +1,6 @@
+test_id,destination,target_hotel,checkin_date,checkout_date,rooms,adults,children,expected
+TC_002,Ottawa,Ottawa Marriott Hotel,2027-01-15,2027-01-17,1,1,0,success
+TC_003,Ottawa,AC Hotel Ottawa Downtown,2027-01-18,2027-02-02,1,1,0,success
+TC_007,Ottawa,AC Hotel Ottawa Downtown,2027-01-18,2027-01-31,1,1,0,success
+TC_009,XYZINVALID123,,2027-01-15,2027-01-17,1,1,0,error
+TC_010,,,2027-01-18,2027-01-31,1,1,0,error
