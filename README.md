@@ -60,4 +60,4 @@ Run Flow 2: python flow2_guest_validation.py
 
 🤖 AI Use Statement
 ChatGPT (OpenAI) was used to assist with structuring the automation scripts, specifically for handling dynamic React/Alpine.js elements on the PHPTravels website via JavaScript injection. All AI-generated code was reviewed, tested, and explicitly annotated with # AI-ASSISTED comments in the Python scripts.
-
+Bibidh Khatri
