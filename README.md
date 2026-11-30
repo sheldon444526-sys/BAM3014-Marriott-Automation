@@ -3,6 +3,14 @@ Course: BAM-3014 – Basics of Software Testing
 Group: 2
 Industry: Hotel Booking
 
+Introduction:
+This Software Test Plan Project defines the black box functional, usability, and automated end to end testing strategy for Group 2's hotel booking QA engagement. Manual test cases and usability evaluations are executed on Marriott.com, while automated browser tests are executed on the approved mirror platform PHPTravels.net.
+•	Design and execute 10 manual test cases across positive, negative, search, filtering, rate review, and pre payment summary flows on Marriott.com.
+•	Construct and evaluate a Decision Table covering destination validity and date selection combinations.
+•	Log at least 5 reproducible defects or usability findings with severity, priority, evidence, and source, and nominate a Bug of the Project.
+•	Conduct moderated usability sessions with two eligible external participants completing three identical scenario tasks on MS Teams.
+•	Automate two user flows in Selenium WebDriver, Python with explicit waits, at least three meaningful assertions per flow, 5 row CSV data driven testing, and negative validation with error assertions.
+
 👥 Team Members & Roles
 Bibidh Khatri - QA Project Lead & Coordinator
 
