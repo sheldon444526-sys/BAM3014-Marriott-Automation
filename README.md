@@ -23,9 +23,9 @@ Chekube Njoku - Usability Study & Defect Analyst
 🎯 Project Overview
 Our group was assigned the Hotel Booking industry, and we selected Marriott.com for our manual testing, defect logging, and usability study.
 
-Why we switched to PHPTravels.net for Automation
-During our initial automation attempts on Marriott.com, the website's Akamai Bot Manager detected our Selenium scripts and returned 403 Forbidden errors, blocking the search and booking pages with CAPTCHAs.
-As per the project instructions, we received explicit approval from the professor to run our automated scripts on a similar website. We chose PHPTravels.net because it mirrors Marriott's hotel booking flow without enterprise bot detection.
+During the initial phase of automated testing on Marriott.com, the website’s Akamai Bot Manager identified our Selenium scripts as automated activity. This resulted in 403 Forbidden errors and CAPTCHA challenges, preventing access to the hotel search and booking pages.
+
+In accordance with the project guidelines, we obtained approval from our professor to conduct automated testing on an alternative platform. PHPTravels.net was selected because it provides a hotel booking workflow similar to Marriott.com, allowing us to execute our automation scripts without encountering the same bot detection restrictions.
 
 ⚙️ Automation Flows
 We successfully automated two user flows that directly map to our manual test cases (TC_002, TC_003, TC_007, TC_009, TC_010). Both flows use explicit waits (WebDriverWait) and JavaScript injection to bypass modern React/Alpine.js UI blocking.
