@@ -28,7 +28,7 @@ During the initial phase of automated testing on Marriott.com, the website’s A
 In accordance with the project guidelines, we obtained approval from our professor to conduct automated testing on an alternative platform. PHPTravels.net was selected because it provides a hotel booking workflow similar to Marriott.com, allowing us to execute our automation scripts without encountering the same bot detection restrictions.
 
 ⚙️ Automation Flows
-We successfully automated two user flows that directly map to our manual test cases (TC_002, TC_003, TC_007, TC_009, TC_010). Both flows use explicit waits (WebDriverWait) and JavaScript injection to bypass modern React/Alpine.js UI blocking.
+We successfully implemented automation for two user workflows corresponding to our manual test cases (TC_002, TC_003, TC_007, TC_009, and TC_010). Both workflows incorporate explicit waits using WebDriverWait and JavaScript injection to overcome interface interaction challenges associated with modern React and Alpine.js frameworks.
 
 Flow 1: Data-Driven Hotel Search & Selection (flow1_hotel_search.py)
 Type: Data-Driven Testing.
