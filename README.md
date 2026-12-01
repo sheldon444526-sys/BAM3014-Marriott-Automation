@@ -39,12 +39,23 @@ Assertions: Includes at least 3 meaningful assertions per test case (verifying U
 
 Negative Test: Asserts that invalid destinations (XYZINVALID123) and empty destinations are correctly rejected by the system.
 
-Flow 2: Guest Information Validation (flow2_guest_validation.py)
-Type: Negative Testing.
+ Flow 2: Guest Information Validation (flow2_guest_validation.py)
 
-Flow: Navigates to the hotel booking form and intentionally leaves the mandatory "First Name" field blank.
+Type: Negative Testing
 
-Assertion: Asserts that the system displays the appropriate validation error message before allowing the user to proceed.
+Description:
+
+This test focuses on verifying that the hotel booking system correctly handles missing guest information. It checks whether the system prevents users from proceeding with a booking when a required field is left empty.
+
+Testing Process:
+- Navigates to the hotel booking form.
+- Locates the mandatory "First Name" field.
+- Intentionally leaves the First Name field blank while attempting to proceed with the booking.
+- Submits the form to trigger the system's validation process.
+
+Expected Result:
+The test verifies that the system displays an appropriate validation error message indicating that the First Name field is required. It also checks that the user cannot proceed to the next step until the missing information is provided.
+
 
 📂 Repository Structure
 flow1_hotel_search.py - Selenium script for the data-driven hotel search.
