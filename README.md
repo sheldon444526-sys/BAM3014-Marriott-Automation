@@ -58,13 +58,10 @@ The test verifies that the system displays an appropriate validation error messa
 
 
 📂 Repository Structure
-flow1_hotel_search.py - Selenium script for the data-driven hotel search.
-
-flow2_guest_validation.py - Selenium script for the negative guest form validation.
-
-hotel_search_data.csv - Test data used for Flow 1.
-
-screenshots/ - Evidence of test execution (successes and failures).
+flow1_hotel_search.py - Selenium automation script designed to perform data-driven hotel searches.
+flow2_guest_validation.py - Selenium automation script used to test guest information form validation by checking how the system handles missing required fields.
+hotel_search_data.csv - CSV file containing the test data used to execute Flow 1.
+screenshots – Folder containing screenshots captured during test execution, showing both successful and failed test scenarios.
 
 README.md - Project documentation.
 
